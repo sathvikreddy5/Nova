@@ -1,6 +1,6 @@
 # Project Nova
 
-> An developer portfolio using Mern and other technologies
+> An 3D developer portfolio built using React, Three.js, React Three Fiber, and modern web technologies.
 
 ## 🌌 Overview
 
