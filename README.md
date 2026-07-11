@@ -1,6 +1,6 @@
 # Project Nova
 
-> An immersive 3D developer portfolio
+> An developer portfolio using Mern and other technologies
 
 ## 🌌 Overview
 
