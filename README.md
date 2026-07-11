@@ -4,7 +4,7 @@
 
 ## 🌌 Overview
 
-Project Nova is a futuristic developer portfolio inspired by space exploration. Instead of a traditional webpage, visitors embark on an interactive journey through different sections of the portfolio.
+Project Nova is a  developer portfolio inspired by space exploration. Instead of a traditional webpage, visitors embark on an interactive journey through different sections of the portfolio.
 
 The project combines modern UI/UX design, 3D graphics, smooth animations, and glassmorphism to create an engaging experience while showcasing projects, technical skills, achievements, and contact information.
 
@@ -80,84 +80,6 @@ src
 │
 └── App.jsx
 ```
-
----
-
-## 📸 Screenshots
-
-### Hero Section
-
-> Add screenshot here
-
----
-
-### Skills Section
-
-> Add screenshot here
-
----
-
-### Projects Section
-
-> Add screenshot here
-
----
-
-### Achievements Section
-
-> Add screenshot here
-
----
-
-### Contact Section
-
-> Add screenshot here
-
----
-
-## ⚙️ Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/project-nova-v2.git
-```
-
-Go into the project directory
-
-```bash
-cd project-nova-v2
-```
-
-Install dependencies
-
-```bash
-npm install
-```
-
-Start the development server
-
-```bash
-npm run dev
-```
-
-Build for production
-
-```bash
-npm run build
-```
-
-Preview production build
-
-```bash
-npm run preview
-```
-
----
-
-## 🌐 Live Demo
-
-👉 https://YOUR-PORTFOLIO.vercel.app
 
 ---
 
