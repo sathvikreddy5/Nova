@@ -1,0 +1,33 @@
+.navbar{
+
+    position:fixed;
+
+    top:30px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    gap:20px;
+
+    z-index:1000;
+
+}
+
+.navbar button{
+
+    background:rgba(255,255,255,.08);
+
+    color:white;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    padding:12px 24px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+}

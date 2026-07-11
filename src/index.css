@@ -1,0 +1,22 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    overflow:hidden;
+
+    background:#030712;
+
+    font-family:Inter,sans-serif;
+
+}
+
+#root{
+
+    width:100vw;
+    height:100vh;
+
+}

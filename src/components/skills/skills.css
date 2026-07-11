@@ -1,0 +1,71 @@
+.skills-page{
+    position:fixed;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    z-index:20;
+}
+
+.skill-group{
+    width:320px;
+    padding:30px;
+    border-radius:25px;
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.skill-group h2{
+    color:white;
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:18px;
+}
+
+.skill-card{
+    height:110px;
+    border-radius:18px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:rgba(255,255,255,.05);
+    transition:.35s;
+    cursor:pointer;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    background:#7C3AED;
+}
+
+.skill-icon{
+    font-size:32px;
+    color:white;
+}
+
+.skill-card span{
+    margin-top:12px;
+    color:white;
+}
+
+.next-btn{
+    position:fixed;
+    bottom:50px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:18px 45px;
+    border:none;
+    border-radius:50px;
+    background:#7C3AED;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}

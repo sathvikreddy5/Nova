@@ -1,0 +1,426 @@
+.contact{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:100px 8vw 60px;
+
+    overflow:hidden;
+
+    color:white;
+
+    z-index:20;
+
+}
+
+/* ---------------- HEADER ---------------- */
+
+.contact-header{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.contact-header p{
+
+    color:#38BDF8;
+
+    letter-spacing:6px;
+
+    font-size:14px;
+
+    margin-bottom:12px;
+
+}
+
+.contact-header h1{
+
+    font-size:64px;
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.contact-header span{
+
+    color:#94A3B8;
+
+    font-size:18px;
+
+}
+
+/* ---------------- GRID ---------------- */
+
+.contact-grid{
+
+    width:100%;
+
+    max-width:950px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+/* ---------------- CARD ---------------- */
+
+.contact-card{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:25px;
+
+    padding:26px 30px;
+
+    border-radius:24px;
+
+    text-decoration:none;
+
+    color:white;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    transition:
+    transform .35s,
+    box-shadow .35s,
+    border-color .35s;
+
+}
+
+/* glossy reflection */
+
+.contact-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-60%;
+
+    width:45%;
+
+    height:350%;
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.22),
+
+        transparent
+
+    );
+
+    transform:rotate(25deg);
+
+    transition:1s;
+
+}
+
+.contact-card:hover::before{
+
+    left:130%;
+
+}
+
+/* glow */
+
+.contact-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#38BDF8;
+
+    box-shadow:
+
+    0 20px 50px rgba(56,189,248,.25),
+
+    0 0 30px rgba(56,189,248,.18);
+
+}
+
+/* icon */
+
+.contact-card svg:first-child{
+
+    color:#38BDF8;
+
+    flex-shrink:0;
+
+}
+
+/* text */
+
+.contact-card div{
+
+    flex:1;
+
+}
+
+.contact-card h3{
+
+    font-size:22px;
+
+    margin-bottom:6px;
+
+}
+
+.contact-card p{
+
+    color:#94A3B8;
+
+    font-size:15px;
+
+}
+
+/* arrow */
+
+.contact-card svg:last-child{
+
+    color:#38BDF8;
+
+    transition:.3s;
+
+}
+
+.contact-card:hover svg:last-child{
+
+    transform:translate(5px,-5px);
+
+}
+
+/* ---------------- RESUME ---------------- */
+
+.resume-button{
+
+    margin-top:55px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:18px 42px;
+
+    border-radius:999px;
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #38BDF8,
+
+        #2563EB
+
+    );
+
+    transition:.35s;
+
+}
+
+.resume-button:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+    0 0 35px rgba(56,189,248,.45);
+
+}
+
+/* ---------------- FLOATING ORBS ---------------- */
+
+.contact::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:320px;
+
+    height:320px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(56,189,248,.25),
+
+        transparent
+
+    );
+
+    top:5%;
+
+    left:-100px;
+
+    filter:blur(80px);
+
+    animation:float1 9s ease-in-out infinite;
+
+}
+
+.contact::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:280px;
+
+    height:280px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(168,85,247,.22),
+
+        transparent
+
+    );
+
+    bottom:-40px;
+
+    right:-80px;
+
+    filter:blur(80px);
+
+    animation:float2 11s ease-in-out infinite;
+
+}
+
+@keyframes float1{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(40px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes float2{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-35px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:800px){
+
+.contact{
+
+    padding:90px 25px;
+
+}
+
+.contact-header h1{
+
+    font-size:42px;
+
+}
+
+.contact-card{
+
+    padding:20px;
+
+}
+
+.contact-card h3{
+
+    font-size:18px;
+
+}
+
+.resume-button{
+
+    width:100%;
+
+    justify-content:center;
+
+}
+
+}
