@@ -91,8 +91,6 @@ I'm Sathvik Reddy, a Computer Science undergraduate passionate about
 - MERN Stack
 - Java
 - Data Structures & Algorithms
-- Three.js
-- Cloud Computing
 
 I enjoy building modern web applications with immersive user experiences.
 
@@ -100,9 +98,9 @@ I enjoy building modern web applications with immersive user experiences.
 
 ## 📬 Connect With Me
 
-- 💼 LinkedIn: https://linkedin.com/in/YOUR_PROFILE
-- 💻 GitHub: https://github.com/YOUR_USERNAME
-- 📧 Email: YOUR_EMAIL@gmail.com
+- 💼 LinkedIn: [https://linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/sathvik-reddy-4027832a2/)
+- 💻 GitHub: https://github.com/sathvikreddy5
+- 📧 Email: r.sathvikredddy@gmail.com
 
 ---
 
