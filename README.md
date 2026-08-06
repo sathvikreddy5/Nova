@@ -1,6 +1,6 @@
 # Project Nova
 
-> An 3D developer portfolio built using React, Three.js, React Three Fiber, and modern web technologies.
+> An developer portfolio built using React, Three.js, React Three Fiber, and modern web technologies.
 
 ## 🌌 Overview
 
