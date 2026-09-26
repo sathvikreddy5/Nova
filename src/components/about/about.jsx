@@ -9,39 +9,26 @@ function About() {
 
   return (
     <PageWrapper>
+      <section className="about">
+        <div className="about-card">
+          <p className="about-small">ABOUT ME</p>
 
-    <section className="about">
+          <h1>Sathvik Reddy</h1>
 
-      <div className="about-card">
+          <h2>Full Stack Developer</h2>
 
-        <p className="about-small">
-          ABOUT ME
-        </p>
+          <p>
+            Passionate B.Tech student focused on building modern web
+            applications using Javascript, Typescript, webApi, React.js and few
+            related to full stack technologies . I enjoy solving problems which
+            are related to Full stack development.
+          </p>
 
-        <h1>
-          Sathvik Reddy
-        </h1>
-
-        <h2>
-          Full Stack Developer
-        </h2>
-
-        <p>
-          Passionate B.Tech student focused on building modern web
-          applications using React, Three.js, Java, Spring Boot and
-          the MERN Stack. I enjoy solving DSA problems and creating
-          immersive user experiences.
-        </p>
-
-        <button
-          onClick={() => goToSection("skills")}
-        >
-          Continue Journey →
-        </button>
-
-      </div>
-
-    </section>
+          <button onClick={() => goToSection("skills")}>
+            Continue Journey →
+          </button>
+        </div>
+      </section>
     </PageWrapper>
   );
 }

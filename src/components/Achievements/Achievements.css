@@ -1,324 +1,206 @@
 .achievements{
-
     position:fixed;
-
     inset:0;
-
     overflow-y:auto;
-
     padding:120px 8vw 80px;
-
     color:white;
-
     z-index:20;
-
 }
 
 .achievements-header{
-
     text-align:center;
-
     margin-bottom:55px;
-
 }
 
 .achievements-header p{
-
     color:#38BDF8;
-
     letter-spacing:6px;
-
-    font-size:14px;
-
+    font-size:24px;
     margin-bottom:10px;
-
+}
+.sp1{
+    color:#38BDF8;
+    letter-spacing:4px;
+    font-size:24px;
+    margin-bottom:10px;   
 }
 
 .achievements-header h1{
-
     font-size:58px;
-
     margin-bottom:15px;
-
 }
 
 .achievements-header span{
-
     color:#94A3B8;
-
     font-size:18px;
-
 }
 
 /* ---------- Section ---------- */
 
 .section-title{
-
     font-size:28px;
-
     font-weight:700;
-
     margin:50px 0 25px;
-
     color:white;
-
 }
 
 /* ---------- Competition ---------- */
 
 .competition-grid{
-
     display:grid;
-
     grid-template-columns:repeat(2,1fr);
-
     gap:30px;
-
 }
 
 .competition-card{
-
     padding:30px;
-
     border-radius:22px;
-
     background:rgba(255,255,255,.05);
-
     backdrop-filter:blur(18px);
-
     border:1px solid rgba(255,255,255,.08);
-
     transition:.35s;
-
 }
 
 .competition-card:hover{
-
     transform:translateY(-8px);
-
     border-color:#38BDF8;
-
     box-shadow:
     0 15px 40px rgba(56,189,248,.25);
-
 }
 
 .competition-card h2{
-
     margin:18px 0 12px;
-
     font-size:26px;
-
 }
 
 .competition-card p{
-
     color:#CBD5E1;
-
     line-height:1.7;
-
 }
 
 .gold,
 .silver{
-
     display:inline-block;
-
     padding:8px 18px;
-
     border-radius:999px;
-
     font-size:14px;
-
     font-weight:700;
-
 }
 
 .gold{
-
     background:rgba(250,204,21,.15);
-
     color:#FACC15;
-
 }
 
 .silver{
-
     background:rgba(203,213,225,.18);
-
     color:#E2E8F0;
-
 }
 
 /* ---------- Coding Profiles ---------- */
 
 .profiles-grid{
-
     display:grid;
-
     grid-template-columns:repeat(3,1fr);
-
     gap:22px;
-
 }
 
 .profile-card{
-
     text-decoration:none;
-
     color:white;
-
     padding:28px;
-
     border-radius:22px;
-
     background:rgba(255,255,255,.05);
-
     border:1px solid rgba(255,255,255,.08);
-
     backdrop-filter:blur(18px);
-
     transition:.35s;
-
 }
 
 .profile-card:hover{
-
     transform:translateY(-8px);
-
     border-color:#38BDF8;
-
     box-shadow:
     0 15px 35px rgba(56,189,248,.25);
-
 }
 
 .profile-card h3{
-
     font-size:24px;
-
     margin-bottom:18px;
-
 }
 
 .profile-card p{
-
     color:#CBD5E1;
-
 }
 
 .profile-card span{
-
     display:inline-block;
-
     margin-top:22px;
-
     color:#38BDF8;
-
     font-weight:600;
-
 }
 
 /* ---------- Certificates ---------- */
 
 .certificates{
-
     display:flex;
-
     flex-wrap:wrap;
-
     gap:18px;
-
 }
 
 .certificates span{
-
     padding:14px 22px;
-
     border-radius:999px;
-
     background:rgba(56,189,248,.12);
-
     border:1px solid rgba(56,189,248,.25);
-
     transition:.3s;
-
 }
 
 .certificates span:hover{
-
     background:#38BDF8;
-
 }
 
 /* ---------- Education ---------- */
 
 .education-card{
-
     padding:35px;
-
     border-radius:24px;
-
     background:rgba(255,255,255,.05);
-
     border:1px solid rgba(255,255,255,.08);
-
     backdrop-filter:blur(18px);
-
 }
 
 .education-card h2{
-
     margin-bottom:15px;
-
 }
 
 .education-card p{
-
     color:#CBD5E1;
-
     line-height:1.8;
-
 }
 
 /* ---------- Focus ---------- */
 
 .focus-grid{
-
     display:flex;
-
     flex-wrap:wrap;
-
     gap:18px;
-
 }
 
 .focus-grid span{
-
     padding:14px 24px;
-
     border-radius:999px;
-
     background:rgba(168,85,247,.15);
-
     border:1px solid rgba(168,85,247,.25);
-
 }
 
 /* ---------- Button ---------- */
 
 .next-section{
-
     display:block;
-
     margin:60px auto 20px;
-
     padding:18px 42px;
-
     border:none;
-
     border-radius:999px;
-
     background:linear-gradient(
         135deg,
         #38BDF8,
@@ -326,22 +208,15 @@
     );
 
     color:white;
-
     font-size:17px;
-
     cursor:pointer;
-
     transition:.35s;
-
 }
 
 .next-section:hover{
-
     transform:translateY(-5px);
-
     box-shadow:
     0 0 30px rgba(56,189,248,.45);
-
 }
 
 /* ---------- Responsive ---------- */
@@ -349,37 +224,25 @@
 @media(max-width:1000px){
 
 .competition-grid{
-
     grid-template-columns:1fr;
-
 }
 
 .profiles-grid{
-
     grid-template-columns:1fr;
-
 }
-
 }
 
 @media(max-width:700px){
 
 .achievements{
-
     padding:95px 20px 50px;
-
 }
 
 .achievements-header h1{
-
     font-size:40px;
-
 }
 
 .section-title{
-
     font-size:22px;
-
 }
-
 }

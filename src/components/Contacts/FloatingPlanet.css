@@ -1,0 +1,211 @@
+.floating-planet{
+
+    position:absolute;
+
+    width:170px;
+
+    text-decoration:none;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    transition:
+    transform .25s ease,
+    filter .3s ease;
+
+    cursor:pointer;
+
+    animation:float 6s ease-in-out infinite;
+
+}
+
+/* ---------------- PLANET ---------------- */
+
+.planet-core{
+
+    position:relative;
+
+    width:115px;
+
+    height:115px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(
+        circle at 30% 30%,
+        rgba(255,255,255,.18),
+        rgba(56,189,248,.18),
+        rgba(10,15,30,.92)
+    );
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+
+    inset 0 0 35px rgba(255,255,255,.08),
+
+    0 0 35px rgba(56,189,248,.18);
+
+}
+
+/* glossy reflection */
+
+.planet-core::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-80%;
+
+    left:-60%;
+
+    width:60%;
+
+    height:240%;
+
+    transform:rotate(25deg);
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.25),
+
+        transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.floating-planet:hover .planet-core::before{
+
+    left:150%;
+
+}
+
+/* ---------------- GLOW ---------------- */
+
+.planet-glow{
+
+    position:absolute;
+
+    width:150px;
+
+    height:150px;
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(56,189,248,.32),
+
+        transparent
+
+    );
+
+    filter:blur(35px);
+
+    z-index:-1;
+
+    transition:.3s;
+
+}
+
+.floating-planet:hover .planet-glow{
+
+    transform:scale(1.35);
+
+    filter:blur(45px);
+
+}
+
+/* ---------------- ICON ---------------- */
+
+.planet-emoji{
+
+    font-size:42px;
+
+}
+
+/* ---------------- TEXT ---------------- */
+
+.floating-planet h3{
+
+    margin-top:18px;
+
+    font-size:22px;
+
+}
+
+.floating-planet p{
+
+    color:#94A3B8;
+
+    margin-top:8px;
+
+    font-size:14px;
+
+    text-align:center;
+
+    line-height:1.5;
+
+}
+
+/* ---------------- HOVER ---------------- */
+
+.floating-planet:hover{
+
+    filter:brightness(1.2);
+
+}
+
+/* ---------------- FLOAT ---------------- */
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-15px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}

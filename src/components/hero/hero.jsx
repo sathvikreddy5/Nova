@@ -3,7 +3,7 @@ import { useJourney } from "../../context/JourneyContext";
 
 function Hero({ journeyStarted, setJourneyStarted }) {
 
-  const { section, goToSection  } = useJourney();
+  const { section, goToSection } = useJourney();
 
   if (section !== "hero") return null;
 
@@ -12,41 +12,42 @@ function Hero({ journeyStarted, setJourneyStarted }) {
 
       <div className={journeyStarted ? "hero-content hide" : "hero-content"}>
 
-        <p className="hero-small">
-          PROJECT NOVA
-        </p>
+  
 
-        <h1>
-          Sathvik
-          <br />
-          Reddy
+        <h1 className="hero-title">
+          THE   
+          <span>     DEVELOPER'S COSMOS</span>
         </h1>
 
-        <h2>
-          Software Engineer
-        </h2>
-
         <p className="hero-tagline">
-          Building immersive web experiences using
-          React, Three.js and the MERN Stack.
+          Every section is a destination.
+          Every project is a mission.
+          Every achievement marks another milestone.
         </p>
 
-                <button
+        <button
+          className="hero-btn"
           onClick={() => {
-            console.log("Button clicked");
+
             setJourneyStarted(true);
 
             setTimeout(() => {
-              console.log("Going to about");
+
               goToSection("about");
-            }, 1800);
+
+            }, 1000);
+
           }}
         >
-          BEGIN JOURNEY →
+          Begin Mission
+
         </button>
-              </div>
-            </section>
-          );
+
+      </div>
+
+    </section>
+  );
+
 }
 
 export default Hero;

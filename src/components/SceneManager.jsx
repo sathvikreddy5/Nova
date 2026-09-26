@@ -35,7 +35,11 @@ function SceneManager({
       return <Achievements />;
 
     case "contact":
-      return <Contact />;
+      return (
+        <Contact
+            setJourneyStarted={setJourneyStarted}
+        />
+      );
 
     default:
       return null;

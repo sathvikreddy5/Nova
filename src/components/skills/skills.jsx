@@ -114,18 +114,11 @@ export default function Skills() {
             MY SKILLS
           </p>
 
-          {/* <h6
-            style={{
-              fontSize: "36px",
-            }}
-          >
-            Technology Universe
-          </h6> */}
-
           <p
             style={{
               color: "#ccd8e8",
               marginTop: "22px",
+              letterSpacing :"5px",
             }}
           >
             Technologies I work with to make web applications.
@@ -138,6 +131,7 @@ export default function Skills() {
           onClick={() => goToSection("projects")}
           style={{
             position: "absolute",
+            fontSize: "17px",
             bottom: 45,
             left: "50%",
             transform: "translateX(-50%)",
@@ -146,11 +140,10 @@ export default function Skills() {
             borderRadius: "40px",
             background: "#38BDF8",
             color: "white",
-            fontSize: "17px",
-            fontWeight: "600",
             cursor: "pointer",
-            boxShadow: "0 0 25px rgba(56,189,248,.35)",
             zIndex: 100,
+            fontWeight: "600",
+            boxShadow: "0 0 25px rgba(56,189,248,.35)",
           }}
         >
           Continue Journey →

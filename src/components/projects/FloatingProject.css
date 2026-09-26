@@ -1,0 +1,311 @@
+.floating-project{
+
+    position:relative;
+
+    width:520px;
+
+    min-height:420px;
+
+    flex-shrink:0;
+
+    perspective:1200px;
+
+    overflow:visible;
+
+    z-index:1;
+
+}
+
+.project-inner{
+
+    transition:
+
+        transform .35s ease,
+
+        box-shadow .35s ease;
+
+    transform-origin:center;
+
+}
+
+.floating-project:hover .project-inner{
+
+    transform:scale(1.08);
+
+}
+
+/* ---------------- GLASS POD ---------------- */
+
+.glass-pod{
+
+    position:relative;
+
+    padding:40px;
+
+    min-height:420px;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    backdrop-filter:blur(22px);
+
+    background:
+
+    linear-gradient(
+
+        145deg,
+
+        rgba(255,255,255,.08),
+
+        rgba(16,25,40,.55)
+
+    );
+
+    border:1px solid rgba(255,255,255,.12);
+
+    box-shadow:
+
+        inset 0 0 35px rgba(255,255,255,.05),
+
+        0 15px 45px rgba(0,0,0,.45),
+
+        0 0 35px rgba(56,189,248,.18);
+
+    transition:.35s;
+
+}
+
+/* glossy reflection */
+
+.glass-pod::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120%;
+
+    left:-50%;
+
+    width:45%;
+
+    height:280%;
+
+    transform:rotate(25deg);
+
+    background:
+
+    linear-gradient(
+
+        90deg,
+
+        transparent,
+
+        rgba(255,255,255,.28),
+
+        transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.floating-project:hover .glass-pod::before{
+
+    left:160%;
+
+}
+
+.floating-project:hover .glass-pod{
+
+    box-shadow:
+
+        inset 0 0 45px rgba(255,255,255,.08),
+
+        0 0 55px rgba(56,189,248,.45),
+
+        0 0 120px rgba(56,189,248,.18);
+
+}
+
+/* ---------------- GLOW ---------------- */
+
+.pod-glow{
+
+    position:absolute;
+
+    width:230px;
+
+    height:230px;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    border-radius:50%;
+
+    background:
+
+    radial-gradient(
+
+        circle,
+
+        rgba(56,189,248,.35),
+
+        transparent
+
+    );
+
+    filter:blur(55px);
+
+    z-index:-1;
+
+}
+
+/* ---------------- TITLE ---------------- */
+
+.glass-pod h2{
+
+    font-size:30px;
+
+    margin-bottom:18px;
+
+    color:white;
+
+}
+
+.glass-pod p{
+
+    color:#B8C5D6;
+
+    font-size:16px;
+
+    line-height:1.9;
+
+    margin-bottom:24px;
+
+}
+
+.features{
+
+    margin:22px 0;
+
+}
+
+.features p{
+
+    margin:8px 0;
+
+    color:#CBD5E1;
+
+}
+
+/* ---------------- TECH ---------------- */
+
+.pod-tech{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:26px;
+
+}
+
+.pod-tech span{
+
+    padding:8px 14px;
+
+    border-radius:999px;
+
+    background:rgba(56,189,248,.12);
+
+    border:1px solid rgba(56,189,248,.25);
+
+    color:#7DD3FC;
+
+    font-size:13px;
+
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.pod-buttons{
+
+    display:flex;
+
+    gap:16px;
+
+}
+
+.pod-buttons a{
+
+    flex:1;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    padding:13px;
+
+    border-radius:14px;
+
+    color:white;
+
+    font-weight:700;
+
+    transition:.3s;
+
+    background:
+
+    linear-gradient(
+
+        135deg,
+
+        #2563EB,
+
+        #38BDF8
+
+    );
+
+}
+
+.pod-buttons a:hover{
+
+    transform:translateY(-4px);
+
+}
+.floating-project:hover{
+
+    z-index:999;
+
+}
+/* ---------------- FLOAT ---------------- */
+
+@keyframes podFloat{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}

@@ -30,9 +30,9 @@ export function JourneyProvider({ children }) {
 
         setTransitioning(false);
 
-      }, 900);
+      }, 700);
 
-    }, 700);
+    }, 450);
 
   };
 

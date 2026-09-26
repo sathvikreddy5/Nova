@@ -1,140 +1,87 @@
 import "./Contacts.css";
 import { useJourney } from "../../context/JourneyContext";
 import PageWrapper from "../PageWrapper";
-import { SiLinkedin } from "react-icons/si";
-import {
-  Mail,
-  Phone,
-  FileText,
-  ArrowUpRight,
-  Globe
-} from "lucide-react";
-export default function Contact() {
 
-  const { section } = useJourney();
+const contacts = [
+  {
+    emoji: "📧",
+    title: "Email",
+    value: "r.sathvikredddy@gmail.com",
+    link: "mailto:r.sathvikredddy@gmail.com",
+    className: "email",
+  },
+  {
+    emoji: "💼",
+    title: "LinkedIn",
+    value: "Sathvik reddy",
+    link: "https://www.linkedin.com/in/sathvik-reddy-4027832a2/",
+    className: "linkedin",
+  },
+  {
+    emoji: "📱",
+    title: "Mobile",
+    value: "+91 9121469598",
+    link: "tel:+91 9121469598",
+    className: "mobile",
+  },
+];
+
+export default function Contact({ setJourneyStarted }) {
+  const { section, goToSection } = useJourney();
 
   if (section !== "contact") return null;
 
   return (
-
     <PageWrapper>
-
       <section className="contact">
+        {/* TITLE */}
 
-        <div className="contact-header">
-
-          <p>MISSION CONTROL</p>
-
-          <h1>Let's Connect</h1>
-
-          <span>
-
-            Ready to build something extraordinary together?
-
-          </span>
-
+        <div className="contact-title">
+          <p>Let's Connect</p>
         </div>
 
-        <div className="contact-grid">
+        {/* FLOATING PLANETS */}
 
-          {/* EMAIL */}
+        <div className="orbit-container">
+          {contacts.map((item) => (
+            <a
+              key={item.title}
+              href={item.link}
+              target={item.title === "LinkedIn" ? "_blank" : "_self"}
+              rel="noreferrer"
+              className={`orbit-card ${item.className}`}
+            >
+              <div className="planet">
+                <div className="planet-ring"></div>
 
-          <a
+                <span className="planet-icon">{item.emoji}</span>
+              </div>
 
-            href="mailto:yourmail@gmail.com"
+              <h3>{item.title}</h3>
 
-            className="contact-card"
-
-          >
-
-            <Mail size={30} />
-
-            <div>
-
-              <h3>Email</h3>
-
-              <p>yourmail@gmail.com</p>
-
-            </div>
-
-            <ArrowUpRight size={22}/>
-
-          </a>
-
-          {/* LINKEDIN */}
-
-          <a
-
-            href="https://linkedin.com/in/YOURPROFILE"
-
-            target="_blank"
-
-            rel="noreferrer"
-
-            className="contact-card"
-
-          >
-
-            <SiLinkedin size={28} color="#0A66C2" />
-
-            <div>
-
-              <h3>LinkedIn</h3>
-
-              <p>Connect professionally</p>
-
-            </div>
-
-            <ArrowUpRight size={22}/>
-
-          </a>
-
-          {/* MOBILE */}
-
-          <a
-
-            href="tel:+919999999999"
-
-            className="contact-card"
-
-          >
-
-            <Phone size={30}/>
-
-            <div>
-
-              <h3>Mobile</h3>
-
-              <p>+91 99999 99999</p>
-
-            </div>
-
-            <ArrowUpRight size={22}/>
-
-          </a>
-
+              <p>{item.value}</p>
+            </a>
+          ))}
         </div>
 
-        <a
+        {/* RESTART */}
 
-          href="/resume.pdf"
+        <button
+          className="restart-button"
+          onClick={() => {
+            window.scrollTo({
+              top: 0,
 
-          download
+              behavior: "smooth",
+            });
+            setJourneyStarted(false);
 
-          className="resume-button"
-
+            goToSection("hero");
+          }}
         >
-
-          <FileText size={24}/>
-
-          Download Resume
-
-        </a>
-
+          Back to home page
+        </button>
       </section>
-
     </PageWrapper>
-
   );
-
 }
