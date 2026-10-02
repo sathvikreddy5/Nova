@@ -10,7 +10,7 @@ The project combines modern UI/UX design, 3D graphics, smooth animations, and gl
 
 ---
 
-## ✨ Features
+##  Features
 
 - 🚀 Interactive Hero Section
 - 🌍 About Me
