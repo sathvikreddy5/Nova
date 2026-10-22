@@ -10,7 +10,6 @@ export default function SkillNode({
 }) {
 
   const node = useRef();
-
   const [hovered, setHovered] = useState(false);
 
   useFrame((state) => {
@@ -61,7 +60,7 @@ export default function SkillNode({
           />
         </mesh>
 
-        {/* Main Skill */}
+        {/* Main Skills are used  */}
 
         <mesh
           onPointerOver={() => setHovered(true)}
@@ -106,7 +105,6 @@ export default function SkillNode({
             >
                 {name}
             </div>
-
             </Html>
             </group>
     </Float>
