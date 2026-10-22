@@ -14,45 +14,25 @@ export default function GravityNavbar() {
   const { section, goToSection } = useJourney();
 
   return (
-
     <nav className="navbar">
-
       <div className="logo">
-
         PROJECT NOVA
-
       </div>
-
       <div className="nav-links">
-
         {
-
           items.map((item)=>(
-
             <button
-
               key={item.id}
-
               onClick={()=>goToSection(item.id)}
-
               className={
-
                 section===item.id
-
                 ? "active"
-
                 : ""
-
               }
-
             >
-
               {item.label}
-
             </button>
-
           ))
-
         }
 
       </div>
