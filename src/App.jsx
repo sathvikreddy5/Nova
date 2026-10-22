@@ -10,16 +10,12 @@ function App() {
   const [journeyStarted, setJourneyStarted] = useState(false);
 
   return (
-
     <JourneyProvider>
-
       <Universe
         journeyStarted={journeyStarted}
       />
-
       <GravityNavbar />
       <JourneyTransition />
-
       <SceneManager
         journeyStarted={journeyStarted}
         setJourneyStarted={setJourneyStarted}
