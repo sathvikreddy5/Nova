@@ -11,38 +11,28 @@ export default function ProjectCard({
   const [hovered, setHovered] = useState(false);
 
   return (
-
     <Float
       speed={2}
       floatIntensity={0.4}
     >
-
       <group
         position={position}
       >
-
         <mesh
           onPointerOver={() => setHovered(true)}
           onPointerOut={() => setHovered(false)}
           scale={hovered ? 1.1 : 1}
         >
-
           <boxGeometry
             args={[2.2,1.2,.25]}
           />
 
           <meshStandardMaterial
-
             color="#0F172A"
-
             emissive={color}
-
             emissiveIntensity={hovered ? 2 : .8}
-
             metalness={.8}
-
             roughness={.25}
-
           />
 
         </mesh>
@@ -75,11 +65,8 @@ export default function ProjectCard({
             >
               {tech}
             </p>
-
           </div>
-
         </Html>
-
       </group>
 
     </Float>
