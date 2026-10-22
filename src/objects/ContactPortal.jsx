@@ -31,17 +31,12 @@ const links = [
 ];
 
 export default function ContactPortal(){
-
   const portal=useRef();
-
   const ring=useRef();
 
   useFrame((state)=>{
-
     portal.current.rotation.y+=0.003;
-
     ring.current.rotation.z+=0.004;
-
     portal.current.position.y=
       Math.sin(state.clock.elapsedTime*.8)*.2;
 
@@ -57,89 +52,54 @@ export default function ContactPortal(){
       >
 
         <mesh>
-
           <torusGeometry
             args={[2,0.28,64,150]}
           />
 
           <meshStandardMaterial
-
             color="#38BDF8"
-
             emissive="#38BDF8"
-
             emissiveIntensity={4}
-
           />
-
         </mesh>
-
       </Float>
-
       <Ring
-
         ref={ring}
-
         args={[3.8,4,128]}
-
         rotation={[Math.PI/2,0,0]}
-
       >
-
         <meshBasicMaterial
-
           color="#38BDF8"
-
           transparent
-
           opacity={.35}
-
         />
 
       </Ring>
-
       {
-
         links.map((item)=>{
 
           const r=5;
-
           const rad=item.angle*Math.PI/180;
 
           return(
-
             <group
-
               key={item.label}
-
               position={[
-
                 Math.cos(rad)*r,
-
                 0,
-
                 Math.sin(rad)*r
-
               ]}
-
             >
-
               <mesh>
 
                 <sphereGeometry
                   args={[0.18,32,32]}
                 />
-
                 <meshStandardMaterial
-
                   color={item.color}
-
                   emissive={item.color}
-
                   emissiveIntensity={4}
-
                 />
-
               </mesh>
 
               <Html
@@ -149,37 +109,22 @@ export default function ContactPortal(){
               >
 
                 <div
-
                   style={{
-
                     color:item.color,
-
                     fontWeight:"700",
-
                     textShadow:`0 0 20px ${item.color}`,
-
                     whiteSpace:"nowrap",
-
                     pointerEvents:"auto",
-
                     cursor:"pointer"
-
                   }}
-
                 >
 
                   {item.label}
-
                 </div>
-
               </Html>
-
             </group>
-
           );
-
         })
-
       }
 
     </group>
