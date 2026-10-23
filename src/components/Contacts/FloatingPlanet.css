@@ -16,23 +16,14 @@
 /* ---------------- PLANET ---------------- */
 
 .planet-core{
-
     position:relative;
-
     width:115px;
-
     height:115px;
-
     border-radius:50%;
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     overflow:hidden;
-
     background:
     radial-gradient(
         circle at 30% 30%,
@@ -40,53 +31,31 @@
         rgba(56,189,248,.18),
         rgba(10,15,30,.92)
     );
-
     border:1px solid rgba(255,255,255,.12);
-
     backdrop-filter:blur(18px);
-
     box-shadow:
-
     inset 0 0 35px rgba(255,255,255,.08),
-
     0 0 35px rgba(56,189,248,.18);
-
 }
 
 /* glossy reflection */
 
 .planet-core::before{
-
     content:"";
-
     position:absolute;
-
     top:-80%;
-
     left:-60%;
-
     width:60%;
-
     height:240%;
-
     transform:rotate(25deg);
-
     background:
-
     linear-gradient(
-
         90deg,
-
         transparent,
-
         rgba(255,255,255,.25),
-
         transparent
-
     );
-
     transition:.8s;
-
 }
 
 .floating-planet:hover .planet-core::before{
