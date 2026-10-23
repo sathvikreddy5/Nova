@@ -19,7 +19,7 @@ function About() {
 
           <p>
             Passionate B.Tech student focused on building modern web
-            applications using Javascript, Typescript, webApi, React.js and few
+            applications using Javascript, tailwind css, express.js, node.js,  webApi, React.js and few
             related to full stack technologies . I enjoy solving problems which
             are related to Full stack development.
           </p>
