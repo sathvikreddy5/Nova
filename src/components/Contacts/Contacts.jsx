@@ -53,12 +53,9 @@ export default function Contact({ setJourneyStarted }) {
             >
               <div className="planet">
                 <div className="planet-ring"></div>
-
                 <span className="planet-icon">{item.emoji}</span>
               </div>
-
               <h3>{item.title}</h3>
-
               <p>{item.value}</p>
             </a>
           ))}
