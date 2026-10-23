@@ -1,27 +1,16 @@
 .floating-planet{
-
     position:absolute;
-
     width:170px;
-
     text-decoration:none;
-
     color:white;
-
     display:flex;
-
     flex-direction:column;
-
     align-items:center;
-
     transition:
     transform .25s ease,
     filter .3s ease;
-
     cursor:pointer;
-
     animation:float 6s ease-in-out infinite;
-
 }
 
 /* ---------------- PLANET ---------------- */
