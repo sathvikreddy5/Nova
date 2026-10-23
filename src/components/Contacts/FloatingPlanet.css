@@ -67,39 +67,25 @@
 /* ---------------- GLOW ---------------- */
 
 .planet-glow{
-
     position:absolute;
-
     width:150px;
-
     height:150px;
-
     border-radius:50%;
-
     background:
 
     radial-gradient(
-
         circle,
-
         rgba(56,189,248,.32),
-
         transparent
-
     );
 
     filter:blur(35px);
-
     z-index:-1;
-
     transition:.3s;
-
 }
 
 .floating-planet:hover .planet-glow{
-
     transform:scale(1.35);
-
     filter:blur(45px);
 
 }
@@ -107,63 +93,41 @@
 /* ---------------- ICON ---------------- */
 
 .planet-emoji{
-
     font-size:42px;
-
 }
 
 /* ---------------- TEXT ---------------- */
 
 .floating-planet h3{
-
     margin-top:18px;
-
     font-size:22px;
-
 }
 
 .floating-planet p{
-
     color:#94A3B8;
-
     margin-top:8px;
-
     font-size:14px;
-
     text-align:center;
-
     line-height:1.5;
-
 }
 
 /* ---------------- HOVER ---------------- */
 
 .floating-planet:hover{
-
     filter:brightness(1.2);
-
 }
 
 /* ---------------- FLOAT ---------------- */
 
 @keyframes float{
-
     0%{
-
         transform:translateY(0);
-
     }
 
     50%{
-
         transform:translateY(-15px);
-
     }
-
     100%{
-
         transform:translateY(0);
-
     }
-
 }
