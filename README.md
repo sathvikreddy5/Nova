@@ -2,7 +2,7 @@
 
 > An developer portfolio built using React, Three.js, React Three Fiber, and modern web technologies.
 
-## 🌌 Overview
+## Overview
 
 Project Nova is a  developer portfolio inspired by space exploration. Instead of a traditional webpage, visitors embark on an interactive journey through different sections of the portfolio.
 
@@ -26,7 +26,7 @@ The project combines modern UI/UX design, 3D graphics, smooth animations, and gl
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend
 
