@@ -54,7 +54,7 @@ The project combines modern UI/UX design, 3D graphics, smooth animations, and gl
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 src
@@ -83,7 +83,7 @@ src
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 I'm Sathvik Reddy, a Computer Science undergraduate passionate about
 
@@ -96,7 +96,7 @@ I enjoy building modern web applications with immersive user experiences.
 
 ---
 
-## 📬 Connect With Me
+## Connect With Me
 
 - 💼 LinkedIn: [https://linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/sathvik-reddy-4027832a2/)
 - 💻 GitHub: https://github.com/sathvikreddy5
