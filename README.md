@@ -18,11 +18,11 @@ The project combines modern UI/UX design, 3D graphics, smooth animations, and gl
 -  Featured Projects Showcase
 -  Achievements Dashboard
 -  Mission Control Contact Section
-- 🌌 Space-Themed UI
-- ✨ Smooth Page Transitions
-- 🎨 Glassmorphism Design
-- 📱 Responsive Layout
-- ⚡ Optimized Performance
+-  Space-Themed UI
+-  Smooth Page Transitions
+-  Glassmorphism Design
+-  Responsive Layout
+-  Optimized Performance
 
 ---
 
