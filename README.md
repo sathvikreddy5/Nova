@@ -98,18 +98,12 @@ I enjoy building modern web applications with immersive user experiences.
 
 ## Connect With Me
 
-- 💼 LinkedIn: [https://linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/sathvik-reddy-4027832a2/)
-- 💻 GitHub: https://github.com/sathvikreddy5
-- 📧 Email: r.sathvikredddy@gmail.com
+-  LinkedIn: [https://linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/sathvik-reddy-4027832a2/)
+-  GitHub: https://github.com/sathvikreddy5
+-  Email: r.sathvikredddy@gmail.com
 
 ---
 
-## ⭐ Support
-
-If you like this project, consider giving it a ⭐ on GitHub!
-
----
-
-## 📄 License
+## License
 
 This project is licensed under the MIT License.
