@@ -10,14 +10,14 @@ The project combines modern UI/UX design, 3D graphics, smooth animations, and gl
 
 ---
 
-##  Features
+## Features
 
-- 🚀 Interactive Hero Section
-- 🌍 About Me
-- 🪐 3D Solar System Skills Visualization
-- 💻 Featured Projects Showcase
-- 🏆 Achievements Dashboard
-- 📧 Mission Control Contact Section
+-  Interactive Hero Section
+-  About Me
+-  3D Solar System Skills Visualization
+-  Featured Projects Showcase
+-  Achievements Dashboard
+-  Mission Control Contact Section
 - 🌌 Space-Themed UI
 - ✨ Smooth Page Transitions
 - 🎨 Glassmorphism Design
