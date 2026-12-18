@@ -72,9 +72,7 @@ export default function Achievements() {
             rel="noopener noreferrer"
           >
             <h3>🟡 LeetCode</h3>
-
             <p>555+ Problems Solved</p>
-
             <span>View Profile ↗</span>
           </a>
 
