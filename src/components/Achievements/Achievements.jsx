@@ -109,15 +109,10 @@ export default function Achievements() {
 
         <div className="certificates">
           <span>Cisco Python Essentials 1</span>
-
-          <span>Cisco Python Essentials 2</span>
-
+          <span>Cisco Python Essentials 2</span
           <span>Networking Essentials</span>
-
           <span>Operating Systems</span>
-
           <span>Database Management Systems</span>
-
           <span>Data Structures & Algorithms</span>
         </div>
 
