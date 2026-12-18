@@ -12,7 +12,6 @@ export default function Achievements() {
       <section className="achievements">
         <div className="achievements-header">
           <p>MY JOURNEY</p>
-
           <span className="sp1">
             Competitions, coding profiles, certifications .
           </span>
