@@ -118,10 +118,8 @@ export default function Achievements() {
         {/* ================= EDUCATION ================= */}
 
         <div className="section-title">🎓 Education</div>
-
         <div className="education-card">
           <h2>B.Tech - Computer Science Engineering</h2>
-
           <p>
             Building strong fundamentals in software engineering, data
             structures & algorithms, cloud computing and full-stack development.
