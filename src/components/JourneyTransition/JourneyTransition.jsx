@@ -3,6 +3,7 @@ import { useJourney } from "../../context/JourneyContext";
 export default function JourneyTransition() {
 
   const { transitioning } = useJourney();
+  
   return (
     <div
       className={
@@ -10,6 +11,7 @@ export default function JourneyTransition() {
           ? "journey-transition active"
           : "journey-transition"
       }
+      
     >
       <div className="journey-light"></div>
     </div>
