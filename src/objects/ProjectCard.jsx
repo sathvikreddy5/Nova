@@ -68,9 +68,6 @@ export default function ProjectCard({
           </div>
         </Html>
       </group>
-
     </Float>
-
   );
-
 }
