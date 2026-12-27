@@ -3,7 +3,6 @@ import { useFrame } from "@react-three/fiber";
 
 export default function StarField({ journeyStarted }) {
   const group = useRef();
-
   const stars = useMemo(() => {
     const data = [];
 
