@@ -34,11 +34,7 @@ export default function GravityNavbar() {
             </button>
           ))
         }
-
       </div>
-
     </nav>
-
   );
-
 }
