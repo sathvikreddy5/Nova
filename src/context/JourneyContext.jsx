@@ -15,36 +15,24 @@ export function JourneyProvider({ children }) {
 
   const [section, setSection] = useState("hero");
   const [transitioning, setTransitioning] = useState(false);
-
   const goToSection = (target) => {
 
     if (transitioning || target === section) return;
-
     setTransitioning(true);
-
     setTimeout(() => {
-
       setSection(target);
 
       setTimeout(() => {
-
         setTransitioning(false);
-
       }, 700);
-
     }, 450);
-
   };
 
   const goNext = () => {
     const index = sections.indexOf(section);
-
     if (index < sections.length - 1) {
-
       goToSection(sections[index + 1]);
-
     }
-
   };
 
   const goPrevious = () => {
