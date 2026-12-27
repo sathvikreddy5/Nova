@@ -51,11 +51,8 @@ export function JourneyProvider({ children }) {
     const index = sections.indexOf(section);
 
     if (index > 0) {
-
       goToSection(sections[index - 1]);
-
     }
-
   };
 
   return (
@@ -67,19 +64,12 @@ export function JourneyProvider({ children }) {
         goPrevious,
         goToSection,
       }}
-
     >
-
       {children}
-
     </JourneyContext.Provider>
-
   );
-
 }
 
 export function useJourney() {
-
   return useContext(JourneyContext);
-
 }
